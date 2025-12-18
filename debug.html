@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Debug Mode</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: Arial; padding: 20px; background: #1a1a1a; color: white; }
+        .test-box { background: #2a2a2a; padding: 20px; margin: 10px; border-radius: 5px; }
+        .success { background: green; }
+        .error { background: red; }
+    </style>
+</head>
+<body>
+    <h1>Debug Tests</h1>
+    
+    <div class="test-box">
+        <h3>Test 1: JavaScript Console</h3>
+        <button onclick="console.log('Test passed')">Click to Test Console</button>
+        <p>Check F12 → Console for message</p>
+    </div>
+    
+    <div class="test-box">
+        <h3>Test 2: CSS Loading</h3>
+        <div id="css-test" style="width: 100px; height: 100px; background: blue;"></div>
+        <p>Blue box should appear</p>
+    </div>
+    
+    <div class="test-box">
+        <h3>Test 3: File Paths</h3>
+        <div id="file-test"></div>
+        <script>
+            fetch('style.css')
+                .then(response => {
+                    if(response.ok) {
+                        document.getElementById('file-test').innerHTML = 
+                            '<span style="color:green">✓ style.css found</span>';
+                    } else {
+                        document.getElementById('file-test').innerHTML = 
+                            '<span style="color:red">✗ style.css missing</span>';
+                    }
+                });
+        </script>
+    </div>
+</body>
+</html>

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wesley Prosper | Medical Writing Portfolio</title>
+    
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;600;700&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Favicon -->
+   <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    
+    <style>
+        /* Quick loading styles */
+        .loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #0f172a;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+        }
+        
+        .loader-spinner {
+            width: 60px;
+            height: 60px;
+            border: 4px solid rgba(255, 255, 255, 0.1);
+            border-top: 4px solid #d4af37;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-bottom: 20px;
+        }
+        
+        .loader-text {
+            color: white;
+            font-size: 1.2rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="dark-theme">
+    <!-- Loading Animation -->
+    <div class="loader" id="loader">
+        <div class="loader-spinner"></div>
+        <div class="loader-text">Loading Portfolio</div>
+    </div>
+
+    <!-- HEADER -->
+    <header id="main-header">
+        <div class="container">
+            <div class="logo">
+                <a href="#home" class="logo-main">WESLEY <span>PROSPER</span></a>
+                <div class="logo-tagline">Medical Writing Portfolio</div>
+            </div>
+            
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#samples">Samples</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle btn-pulse" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <button class="mobile-menu-btn btn-pulse" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <!-- Morphing Background Effect -->
+        <div class="morphing-bg"></div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <h2>Precision Medical Writing</h2>
+                <p>I transform complex medical concepts into clear, compelling, and clinically accurate content. With a background in Clinical Medicine and Surgery, I deliver evidence-based writing that meets the highest academic and professional standards.</p>
+
+                    <div class="hero-buttons">
+                    <a href="#samples" class="btn btn-primary btn-pulse">
+                        <i class="fas fa-file-medical"></i> View Writing Samples
+                    </a>
+                    <a href="#contact" class="btn btn-secondary btn-pulse">
+                        <i class="fas fa-paper-plane"></i> Contact Me
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                 <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=400&h=500&fit=crop&crop=face"  alt="Dr. Wesley Prosper"
+                        class="profile-image floating">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <p>Medical writer with clinical background, combining scientific accuracy with engaging communication</p>
+            </div>
+            
+            <div class="about-content">
+                <p>I am a freelance academic writer specializing in medical and health sciences content. With a strong foundation in clinical medicine and surgery, I produce clear, well-structured, and evidence-based academic work that meets institutional, journal, and client standards. My focus is accuracy, clarity, proper referencing, and adherence to academic integrity—no shortcuts, no fluff.</p>
+                
+                <p>I am comfortable working with strict deadlines, complex guidelines, and detailed feedback, and I communicate professionally throughout the writing process.</p>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-card reveal floating delay-1">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Education</h3>
+                    <p>Diploma In Clinical Medicine and Surgery</p>
+                </div>
+                <div class="about-card reveal floating delay-2">
+                    <i class="fas fa-book"></i>
+                    <h3>Research Focus</h3>
+                    <p>My work focuses on clinically relevant medical research, with emphasis on infectious diseases, antimicrobial resistance, and evidence-based clinical practice.</p>
+                </div>
+                <div class="about-card reveal floating delay-3">
+                    <i class="fas fa-university"></i>
+                    <h3>Position</h3>
+                    <p>Freelance Writer</p>
+                </div>
+                <div class="about-card reveal floating delay-4">
+                    <i class="fas fa-stethoscope"></i>
+                    <h3>Specialization</h3>
+                    <p>Medical & Health Sciences Academic Writing</p>
+                </div>
+            </div>
+            
+            <!-- Optional: Progress Bars Section (Add if you want to show skills) -->
+            <!-- 
+            <div class="skills-section mt-30 reveal">
+                <h3>Writing Expertise</h3>
+                <div class="progress-bar">
+                    <div class="progress-fill" data-progress="95"></div>
+                </div>
+                <p>Medical Research Papers</p>
+                
+                <div class="progress-bar">
+                    <div class="progress-fill" data-progress="90"></div>
+                </div>
+                <p>Literature Reviews</p>
+                
+                <div class="progress-bar">
+                    <div class="progress-fill" data-progress="85"></div>
+                </div>
+                <p>Case Studies</p>
+            </div>
+            <--
+            
+        </div>
+    </section>
+
+    <!-WRITING SAMPLES SECTION -->
+    <section id="samples" class="reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2>Writing Samples</h2>
+                <p>Examples of my medical writing work across different specialties</p>
+            </div>
+            
+           <!-- Sample 1 -->
+        <div class="sample-card">
+            <div class="sample-icon">
+                 <i class="fas fa-file-pdf"></i>
+                     </div>
+                       <h3>Antibiotic Resistance in Gram-Negative Bacteria</h3>
+                            <p class="sample-meta">Comprehensive Review | Infectious Diseases</p>
+                             <p>Clinical implications and updated treatment guidelines for healthcare professionals.</p>
+                                 <a href="antibiotic-resistance.html" class="btn btn-download btn-pulse glow">
+                                     <i class="fas fa-eye"></i> Read Full Article
+                                 </a>
+                                  <a href="assets/samples/antibiotic-resistance.pdf" class="btn btn-download btn-pulse glow" style="margin-top: 10px;" download>
+                                    <i class="fas fa-download"></i> Download PDF
+                               S  </a>
+        </div>
+                
+                <!-- Sample 2 -->
+                <div class="sample-card reveal floating delay-2">
+                    <div class="sample-icon">
+                        <i class="fas fa-file-medical"></i>
+                    </div>
+                    <h3>Upper GI Bleeding Management</h3>
+                    <p class="sample-meta">Case Study | Gastroenterology</p>
+                    <p>Evidence-based treatment approach for acute upper gastrointestinal bleeding.</p>
+                    <a href="assets/samples/gi-bleeding.pdf" class="btn btn-download btn-pulse glow" target="_blank">
+                        <i class="fas fa-download"></i> View Sample
+                    </a>
+                </div>
+                
+                <!-- Sample 3 -->
+                <div class="sample-card reveal floating delay-3">
+                    <div class="sample-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Glycemic Control in Type 2 Diabetes</h3>
+                    <p class="sample-meta">Systematic Review | Endocrinology</p>
+                    <p>Analysis of factors affecting patient compliance and management outcomes.</p>
+                    <a href="assets/samples/diabetes-management.pdf" class="btn btn-download btn-pulse glow" target="_blank">
+                        <i class="fas fa-download"></i> View Sample
+                    </a>
+                </div>
+                
+                <!-- Sample 4 -->
+                <div class="sample-card reveal floating delay-4">
+                    <div class="sample-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Chronic Venous Insufficiency</h3>
+                    <p class="sample-meta">Anatomical Review | Vascular Medicine</p>
+                    <p>Pathophysiology and updated clinical management approaches.</p>
+                    <a href="assets/samples/venous-insufficiency.pdf" class="btn btn-download btn-pulse glow" target="_blank">
+                        <i class="fas fa-download"></i> View Sample
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Me</h2>
+                <p>Get in touch for writing projects or collaborations</p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-card reveal-left delay-1">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>For project inquiries and consultations</p>
+                    <a href="mailto:wesleyprosper06@gmail.com" class="contact-link">
+                        wesleyprosper06@gmail.com
+                    </a>
+                </div>
+                
+                <div class="contact-card reveal-right delay-2">
+                    <i class="fab fa-linkedin"></i>
+                    <h3>LinkedIn</h3>
+                    <p>Connect for professional networking</p>
+                    <a href="https://www.linkedin.com/in/wesley-prosper-737493394" 
+                       target="_blank" 
+                       class="contact-link">
+                        View LinkedIn Profile
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Simple Social Links -->
+            <div class="contact-social">
+                <a href="mailto:wesleyprosper06@gmail.com" class="social-icon btn-pulse" title="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/wesley-prosper-737493394" 
+                   target="_blank" 
+                   class="social-icon btn-pulse" 
+                   title="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="assets/cv/dr-wesley-prosper-cv.pdf" class="social-icon btn-pulse" title="Download CV" download>
+                    <i class="fas fa-file-download"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="reveal">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Dr. Wesley Prosper</h3>
+                    <p>Medical Writer & Researcher specializing in evidence-based medical content with clinical accuracy and academic rigor.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#samples" class="btn-pulse"><i class="fas fa-chevron-right"></i> Research Papers</a></li>
+                        <li><a href="#samples" class="btn-pulse"><i class="fas fa-chevron-right"></i> Literature Reviews</a></li>
+                        <li><a href="#samples" class="btn-pulse"><i class="fas fa-chevron-right"></i> Case Studies</a></li>
+                        <li><a href="#samples" class="btn-pulse"><i class="fas fa-chevron-right"></i> Medical Editing</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span>Wesley Prosper. All rights reserved.</p>
+                <p>Medical Writing Portfolio | Precision • Clarity • Excellence</p>
+                <p class="theme-info">Theme: <span id="currentTheme">Dark</span> | <button class="theme-switch-text btn-pulse" id="themeSwitchText">Switch to Light</button></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Link to JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
